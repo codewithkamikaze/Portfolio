@@ -87,6 +87,10 @@
 
     --border: 220 20% 88%;
 
+<<<<<<< HEAD
+=======
+    /* ⭐ نجوم بنفس الثيم */
+>>>>>>> bc8ffcdc0b9180e349e02583d75731f1964c12e3
     --star-color: 250 40% 55%;
     --star-opacity: 0.2;
   }
@@ -166,6 +170,10 @@
          hover:scale-105 active:scale-95;
 }
 
+<<<<<<< HEAD
+=======
+/* ⭐ UPDATED (مهم) */
+>>>>>>> bc8ffcdc0b9180e349e02583d75731f1964c12e3
 @utility star {
   @apply absolute rounded-full;
   background-color: hsl(var(--star-color) / var(--star-opacity));
@@ -173,6 +181,10 @@
   animation: twinkle 3s ease-in-out infinite;
 }
 
+<<<<<<< HEAD
+=======
+/* ⭐ تنويع الحركة */
+>>>>>>> bc8ffcdc0b9180e349e02583d75731f1964c12e3
 .star:nth-child(odd) {
   animation-duration: 2s;
 }
