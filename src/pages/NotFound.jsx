@@ -23,8 +23,8 @@ export const NotFound = () => {
             Wait, Where am I?
           </h2>
           <p className="text-gray-400 text-base md:text-lg max-w-md mx-auto leading-relaxed">
-            It looks like you've drifted off course. <br />
-            The page you're looking for has vanished into space.
+            It looks like you&apos;ve drifted off course. <br />
+            The page you&apos;re looking for has vanished into space.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export const NotFound = () => {
 
       <div className="absolute bottom-6 text-center w-full">
         <p className="text-xs tracking-wider text-gray-600 font-medium uppercase">
-          Khalil Aryan <span className="text-purple-500/60">Portfolio</span>
+          Khalil Arian <span className="text-purple-500/60">Portfolio</span>
         </p>
       </div>
     </div>

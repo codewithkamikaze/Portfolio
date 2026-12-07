@@ -4,6 +4,7 @@ import taskImg from "../assets/projects/task.png";
 import dashboardImg from "../assets/projects/dashboard.png";
 import ecomImg from "../assets/projects/ecom.png";
 import pizzaImg from "../assets/projects/pizza.png";
+import toogouImg from "../assets/projects/toogou.png";
 
 const projects = [
   {
@@ -32,7 +33,7 @@ const projects = [
     description:
       "An interactive dashboard that visualizes data with charts and dynamic components.",
     image: dashboardImg,
-    tags: ["React", "material UI", "React-Route"],
+    tags: ["React", "Material UI", "React Router"],
     demoUrl: "https://dashboard-with1-react.netlify.app/",
     githubUrl: "https://github.com/codewithkamikaze/Dashboard-react.git",
   },
@@ -42,7 +43,7 @@ const projects = [
     description:
       "Power up your business with this interactive admin suite, featuring real-time data tracking, responsive UI with TailwindCSS, and robust state management.",
     image: ecomImg,
-    tags: ["React", "TailwindCSS", "Redux"],
+    tags: ["React", "TailwindCSS", "Redux Toolkit"],
     demoUrl: "https://ecom-power-tools.netlify.app/",
     githubUrl: "https://github.com/codewithkamikaze/Ecom-client.git",
   },
@@ -55,6 +56,16 @@ const projects = [
     tags: ["Next.js 14", "React", "TailwindCSS"],
     demoUrl: "https://pi-restaurant.netlify.app/",
     githubUrl: "https://github.com/codewithkamikaze/Pizza-restaurant",
+  },
+  {
+    id: 6,
+    title: "TOOGOU Tools Store",
+    description:
+      "Full-stack e-commerce storefront for TOOGOU industrial and hand tools with product variants, hero showcase slider, admin dashboard, and direct WhatsApp ordering.",
+    image: toogouImg,
+    tags: ["Next.js 15", "React 19", "TypeScript", "TailwindCSS", "Zustand", "Prisma", "PostgreSQL"],
+    demoUrl: "https://toogou-tools-storefront.onrender.com/",
+    githubUrl: "https://github.com/codewithkamikaze/toogou-tools-storefront",
   },
 ];
 
@@ -106,6 +117,7 @@ export const ProjectsSection = () => {
                     <a
                       href={project.demoUrl}
                       target="_blank"
+                      rel="noopener noreferrer"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
                       <ExternalLink size={20} />
@@ -113,6 +125,7 @@ export const ProjectsSection = () => {
                     <a
                       href={project.githubUrl}
                       target="_blank"
+                      rel="noopener noreferrer"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
                       <Github size={20} />
@@ -128,6 +141,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
+            rel="noopener noreferrer"
             href="https://github.com/codewithkamikaze"
           >
             Check My Github <ArrowRight size={16} />

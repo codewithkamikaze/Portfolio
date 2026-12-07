@@ -15,16 +15,15 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              I have over 3 years of experience building responsive, accessible,
-              and high-performance web applications. I specialize in React, and
-              modern frontend technologies to create seamless user experiences.
+              I have been building responsive, accessible, and high-performance
+              web applications since 2023, specializing in React, Next.js, and
+              modern frontend technologies to deliver seamless user experiences.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about solving complex problems with elegant
-              solutions and continuously learning new tools, frameworks, and
-              best practices to stay ahead in the fast-paced web development
-              world.
+              I'm passionate about solving practical problems with clean,
+              maintainable interfaces and continuously refining my workflow with
+              modern tools and best practices.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -34,7 +33,7 @@ export const AboutSection = () => {
 
               <a
                 href="/cv.pdf"
-                download="Khalil-arian-react-dev"
+                download="Khalil-Arian-CV.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
@@ -49,10 +48,10 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg"> Web Development</h4>
+                  <h4 className="font-semibold text-lg">Web Development</h4>
                   <p className="text-muted-foreground">
-                    Building modern, responsive web applications with React, and
-                    TypeScript.
+                    Building modern, responsive web applications with React,
+                    Next.js, and TypeScript.
                   </p>
                 </div>
               </div>
@@ -78,10 +77,10 @@ export const AboutSection = () => {
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
+                  <h4 className="font-semibold text-lg">Project Execution</h4>
                   <p className="text-muted-foreground">
-                    Leading projects from conception to completion with agile
-                    methodologies.
+                    Delivering frontend features and client interfaces from
+                    initial layout to deployment.
                   </p>
                 </div>
               </div>

@@ -7,9 +7,7 @@ import {
   Phone,
   MapPin,
   Linkedin,
-  Twitter,
   Instagram,
-  Twitch,
 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
@@ -67,7 +65,7 @@ export const ContactSection = () => {
                   <Mail className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <h4 className="font-medium"> Email</h4>
+                  <h4 className="font-medium">Email</h4>
                   <a
                     href="mailto:khalil78arian@gmail.com"
                     className="text-muted-foreground hover:text-primary transition-colors"
@@ -81,7 +79,7 @@ export const ContactSection = () => {
                   <Phone className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <h4 className="font-medium"> Phone</h4>
+                  <h4 className="font-medium">Phone</h4>
                   <a
                     href="tel:+963962821941"
                     className="text-muted-foreground hover:text-primary transition-colors"
@@ -95,19 +93,22 @@ export const ContactSection = () => {
                   <MapPin className="h-6 w-6 text-primary" />
                 </div>
                 <div>
-                  <h4 className="font-medium"> Location</h4>
-                  <span className="text-muted-foreground">Syria, Aleppo</span>
+                  <h4 className="font-medium">Location</h4>
+                  <span className="text-muted-foreground">Aleppo, Syria</span>
                 </div>
               </div>
             </div>
 
             {/* Social Links */}
             <div className="pt-8">
-              <h4 className="font-medium mb-4"> Connect With Me</h4>
+              <h4 className="font-medium mb-4">Connect With Me</h4>
               <div className="flex space-x-4 justify-center">
                 <a
                   href="https://www.linkedin.com/in/khalil-arian-8622053b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  className="hover:text-primary transition-colors"
                 >
                   <Linkedin />
                 </a>
@@ -115,6 +116,9 @@ export const ContactSection = () => {
                 <a
                   href="https://www.instagram.com/codewithkamikaze"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className="hover:text-primary transition-colors"
                 >
                   <Instagram />
                 </a>
@@ -124,7 +128,7 @@ export const ContactSection = () => {
 
           {/* Contact Form */}
           <div className="bg-card p-8 rounded-lg shadow-xs">
-            <h3 className="text-2xl font-semibold mb-6"> Send a Message</h3>
+            <h3 className="text-2xl font-semibold mb-6">Send a Message</h3>
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div>
                 <label

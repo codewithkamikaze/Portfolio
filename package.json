@@ -1,15 +1,10 @@
 {
-  "name": "protfolio",
+  "name": "portfolio",
   "private": true,
   "version": "0.0.0",
-<<<<<<< HEAD
-  "type": "module","scripts": {
-    "dev": "vite --open",
-=======
   "type": "module",
   "scripts": {
-    "dev": "vite",
->>>>>>> bc8ffcdc0b9180e349e02583d75731f1964c12e3
+    "dev": "vite --open",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
